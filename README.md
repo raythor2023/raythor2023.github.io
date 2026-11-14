@@ -6,6 +6,30 @@
 - AdMob publisher ID：`pub-7670197263155760`
 - 开发者网站 / 营销网址统一填：`https://raythor2023.github.io/`
 
+## 多个 App 需要多个文件吗？不需要
+
+**app-ads.txt 按「开发者网站域名」组织，不按 App、也不按 Git 仓库组织。**
+
+官方 FAQ 原文：`You must host your app-ads.txt file in the root directory of your developer website`，访问地址固定为 `域名/app-ads.txt`。文件名是字面量，不能改成 `posefunity-app-ads.txt`、`pongtrace-app-ads.txt` 之类按 App 命名；同一根路径下也没有「多个 app-ads.txt」的余地。
+
+| 场景 | 文件数量 | 说明 |
+|---|---|---|
+| 多个 App 都用同一域名（推荐） | **1 个** | 所有 App 的营销网址都填本域名，共用这一份 |
+| 多个 App 用了不同域名 | 每个域名各 1 份 | 是内容相同的**副本**，要同步维护，不是按 App 拆配置 |
+| 新增 App / 广告位 / 聚合平台 | 仍是 1 个 | 聚合平台的记录行追加进同一个文件 |
+
+多个 App 各自在 AdMob 后台验证状态，是因为爬虫从**各自的商店页**读到营销网址再去抓文件；文件本身只有一份。不同 App 接了不同广告平台也不需要分文件——所有授权卖方记录都合并写在这一个文件里。
+
+**一个 Git 仓库里放多个 App 的网页（例如 web-server 同时有 PongTrace 和 PoseFunity 页面）完全正常**，跟 app-ads.txt 放几份没有关系。
+
+### 唯一权威位置
+
+```
+https://raythor2023.github.io/app-ads.txt     ← 爬虫抓这个
+```
+
+`web-server` 仓库 `public/` 下曾放过一份相同内容，部署后位于 `/web-server/app-ads.txt`。爬虫**不会**请求这个带路径的地址，因此它是无效副本，仅作历史参考，不要以它为准。以后维护只改本仓库根目录这一份。
+
 ## ID 层级（别搞混）
 
 | 层级 | 例子 | 作用范围 | 写在 app-ads.txt 里吗 |
