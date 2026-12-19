@@ -1,0 +1,63 @@
+* { box-sizing: border-box }
+:root {
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #16191f;
+  background: #f6f7f9;
+  -webkit-font-smoothing: antialiased;
+}
+html:lang(en) main [lang="zh"], html:lang(zh) main [lang="en"] { display: none }
+body { max-width: 1192px; padding: 0 clamp(18px, 5vw, 56px); margin: auto }
+a { color: inherit; text-decoration: none }
+a:focus-visible { outline: 3px solid #206dd1; outline-offset: 4px }
+header, .brand, nav, .links, .apps, .details { display: flex }
+header, .brand, nav { align-items: center }
+header { justify-content: space-between; padding: 25px 0; border-bottom: 1px solid #dfe2e7 }
+.brand { gap: 10px; font-weight: 700; font-size: 23px; letter-spacing: -.04em }
+nav { border-radius: 24px; padding: 3px; background: #e8ebef }
+nav a { border-radius: 20px; padding: 6px 14px; font-size: 14px; font-weight: 550 }
+html:lang(en) nav [lang=en], html:lang(zh) nav [lang=zh-Hans] {
+  background: white;
+  box-shadow: 0 1px 4px #191f2920;
+}
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(36px, 5.3vw, 64px); letter-spacing: -.055em; line-height: 1.1; margin-top: clamp(40px, 6vw, 76px) }
+h1:lang(zh) { letter-spacing: -.025em }
+.intro { margin: 14px 0 38px; color: #59626f; font-size: clamp(17px, 2vw, 21px) }
+.apps { gap: 22px }
+article {
+  flex: 1;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  border-radius: 26px;
+  box-shadow: 0 8px 26px #1d283209, 0 0 0 1px #1821350a;
+  overflow: hidden;
+}
+.cover { display: grid; place-items: center; height: 196px; isolation: isolate; position: relative; overflow: hidden }
+.cover::before { content: ""; position: absolute; z-index: -1; inset: -50% }
+#posefunity .cover { background: #dcecff }
+#posefunity .cover::before { background: repeating-radial-gradient(ellipse at center, transparent 0 12px, #73a7e847 13px 14px); transform: rotate(-32deg) scaleY(.76) }
+#pongtrace .cover { background: #e2f4e9 }
+#pongtrace .cover::before { background: linear-gradient(90deg, transparent 49.6%, white 49.6% 50.4%, transparent 50.4%), repeating-linear-gradient(white 0 5px, transparent 5px 125px); transform: rotate(24deg) }
+#pinchpic .cover { background: #ffe6d9 }
+#pinchpic .cover::before { background: repeating-radial-gradient(ellipse at 55% 100%, transparent 0 24px, #ffad8a66 25px 27px); transform: rotate(14deg) }
+img { display: block; border-radius: 23%; box-shadow: 0 12px 22px -7px #18233840 }
+.details { flex: 1; flex-direction: column; padding: clamp(20px, 2.3vw, 30px) }
+h2 { font-size: 26px; letter-spacing: -.035em }
+.details p { margin: 8px 0 26px; color: #545d69; text-wrap: pretty }
+.download, .soon { margin-top: auto; text-align: center; border-radius: 24px; font-size: 15px; font-weight: 600; line-height: 46px }
+.download { background: #171a21; color: white }
+.download:hover { background: #374252 }
+.soon { background: #fff0e8; color: #9b4016 }
+.links { justify-content: center; gap: 24px; font-size: 14px; color: #505d70; margin: 12px 0 -10px }
+.links a { padding: 11px 0 }
+.links a:hover { text-decoration: underline }
+footer { padding: 38px 0; color: #646b76; font-size: 14px }
+@media (max-width: 830px) {
+  body { max-width: 560px }
+  .apps { flex-direction: column }
+  header { padding: 18px 0 }
+  nav a { padding-inline: 10px }
+  .cover { height: 168px }
+  .intro { margin-bottom: 26px }
+}

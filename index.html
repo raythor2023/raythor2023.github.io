@@ -1,26 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raythor · PoseFunity</title>
-<style>
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#0d1117; color:#e6edf3; display:flex; min-height:100vh; align-items:center; justify-content:center; }
-  .card { text-align:center; padding:48px 32px; }
-  h1 { font-size:32px; margin:0 0 8px; }
-  p { color:#9198a1; margin:0 0 28px; }
-  a.btn { display:inline-block; background:#238636; color:#fff; text-decoration:none; padding:12px 24px; border-radius:8px; font-weight:600; }
-  a.link { color:#58a6ff; text-decoration:none; display:inline-block; margin-top:20px; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raythor · PoseFunity, PongTrace &amp; Pinchpic</title>
+  <meta name="description" content="Independent iPhone apps by Raythor for motion capture, table tennis training and creative photo editing. Downloads, support and privacy policies.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    const preference = new URLSearchParams(location.search).get('lang');
+    if (preference === 'zh' || (preference !== 'en' && /^zh/i.test(navigator.language))) {
+      document.documentElement.lang = 'zh-Hans';
+      document.title = 'Raythor · PoseFunity、PongTrace 和柔图';
+    }
+  </script>
 </head>
 <body>
-  <div class="card">
-    <h1>PoseFunity</h1>
-    <p>Real-time motion capture &amp; 3D character creation</p>
-    <a class="btn" href="https://apps.apple.com/us/app/posefunity/id6824243238">Download on the App Store</a><br>
-    <a class="link" href="https://raythor2023.github.io/web-server/support/posefunity/">Support</a>
-    &nbsp;·&nbsp;
-    <a class="link" href="https://raythor2023.github.io/web-server/privacy/posefunity/">Privacy Policy</a>
-  </div>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true">
+        <rect width="36" height="36" rx="11" fill="currentColor"/>
+        <path d="M8 26 15 10H22C30 10 27 20 19 20L24 26M15 26 18 19" fill="none" stroke="white" stroke-width="3.3" stroke-linejoin="round"/>
+      </svg>
+      Raythor
+    </div>
+    <nav aria-label="Language / 语言">
+      <a href="?lang=en" lang="en" hreflang="en">English</a>
+      <a href="?lang=zh" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </nav>
+  </header>
+  <main>
+    <h1 lang="en">Motion, sport &amp; creativity.</h1>
+    <h1 lang="zh">捕捉动作，创作影像</h1>
+    <p class="intro" lang="en">Independent iPhone apps by Raythor.</p>
+    <p class="intro" lang="zh">Raythor 独立开发的 iPhone 应用。</p>
+    <div class="apps">
+      <article id="posefunity">
+        <div class="cover"><img src="assets/posefunity.png" width="108" height="108" alt=""></div>
+        <div class="details">
+          <h2>PoseFunity</h2>
+          <p lang="en">Capture your moves with the camera and bring a 3D character to life in real time.</p>
+          <p lang="zh">用摄像头实时捕捉身体动作，让 3D 角色跟着你一起动，录制自己的动画短片。</p>
+          <a class="download" href="https://apps.apple.com/us/app/posefunity/id6824243238">
+            <span lang="en">View on App Store</span><span lang="zh">前往 App Store</span> ↗
+          </a>
+          <div class="links" lang="en">
+            <a href="/web-server/en/support/posefunity/">Support</a>
+            <a href="/web-server/en/privacy/posefunity/">Privacy Policy</a>
+          </div>
+          <div class="links" lang="zh">
+            <a href="/web-server/support/posefunity/">技术支持</a>
+            <a href="/web-server/privacy/posefunity/">隐私政策</a>
+          </div>
+        </div>
+      </article>
+      <article id="pongtrace">
+        <div class="cover"><img src="assets/pongtrace.png" width="108" height="108" alt=""></div>
+        <div class="details">
+          <h2>PongTrace</h2>
+          <p lang="en">Review your table tennis technique, compare strokes side by side and clip your best rallies.</p>
+          <p lang="zh">记录乒乓球训练，对照参考视频分析挥拍姿势，自动剪出精彩回合。</p>
+          <a class="download" href="https://apps.apple.com/us/app/pongtrace/id6811122776">
+            <span lang="en">View on App Store</span><span lang="zh">前往 App Store</span> ↗
+          </a>
+          <div class="links" lang="en">
+            <a href="/web-server/en/support/pongtrace/">Support</a>
+            <a href="/web-server/en/privacy/pongtrace/">Privacy Policy</a>
+          </div>
+          <div class="links" lang="zh">
+            <a href="/web-server/support/pongtrace/">技术支持</a>
+            <a href="/web-server/privacy/pongtrace/">隐私政策</a>
+          </div>
+        </div>
+      </article>
+      <article id="pinchpic">
+        <div class="cover"><img src="assets/pinchpic.png" width="108" height="108" alt=""></div>
+        <div class="details">
+          <h2><span lang="zh">柔图 · </span>Pinchpic</h2>
+          <p lang="en">Stretch a photo with your fingertips, add a jelly bounce and share it as a GIF or short video.</p>
+          <p lang="zh">用指尖推拉照片，加上果冻般的回弹效果，做成 GIF 表情包或短视频。</p>
+          <div class="soon"><span lang="en">Coming soon</span><span lang="zh">即将上线</span></div>
+          <div class="links" lang="en">
+            <a href="/web-server/en/support/pinchpic/">Support</a>
+            <a href="/web-server/en/privacy/pinchpic/">Privacy Policy</a>
+          </div>
+          <div class="links" lang="zh">
+            <a href="/web-server/support/pinchpic/">技术支持</a>
+            <a href="/web-server/privacy/pinchpic/">隐私政策</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>© 2026 Raythor</footer>
 </body>
 </html>
