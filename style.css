@@ -45,11 +45,7 @@ img { display: block; border-radius: 23%; box-shadow: 0 12px 22px -7px #18233840
 .details { flex: 1; flex-direction: column; padding: clamp(20px, 2.3vw, 30px) }
 h2 { font-size: 26px; letter-spacing: -.035em }
 .details p { margin: 8px 0 26px; color: #545d69; text-wrap: pretty }
-.download, .soon { margin-top: auto; text-align: center; border-radius: 24px; font-size: 15px; font-weight: 600; line-height: 46px }
-.download { background: #171a21; color: white }
-.download:hover { background: #374252 }
-.soon { background: #fff0e8; color: #9b4016 }
-.links { justify-content: center; gap: 24px; font-size: 14px; color: #505d70; margin: 12px 0 -10px }
+.links { justify-content: center; gap: 24px; font-size: 14px; color: #505d70; margin: auto 0 -10px; border-top: 1px solid #e8ebef; padding-top: 7px }
 .links a { padding: 11px 0 }
 .links a:hover { text-decoration: underline }
 footer { padding: 38px 0; color: #646b76; font-size: 14px }
